@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <link rel="shortcut icon" href="favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamilla Krattet — Portfolio</title>
+    <link rel="stylesheet" href="css/generel.css">
+    <link rel="stylesheet" href="css/forside.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Caveat:wght@400;700&family=Barlow+Condensed:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="navn-knap">Kamilla Krattet</a>
+        <button class="burger-knap" aria-label="Åbn menu" aria-expanded="false" aria-controls="menu">
+            <span class="burger-knap-streg"></span>
+            <span class="burger-knap-streg"></span>
+        </button>
+    </header>
+
+    <!-- MENU -->
+    <nav class="menu" id="menu" aria-label="Primær navigation" aria-hidden="true">
+        <div class="menu-header">
+            <span class="navn-menu">Kamilla Krattet</span>
+            <button class="kryds-knap" aria-label="Luk menu">✕</button>
+        </div>
+        <div class="links-menu">
+            <a href="work.html" class="link-menu">Work</a>
+            <a href="about.html" class="link-menu">About</a>
+            <a href="contact.html" class="link-menu">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="img-header">
+            <img src="img/portfolio.webp" alt="Kamilla Krattet — Portfolio">
+            <h1>Portfolio</h1>
+        </section>
+
+        <!-- BODY MED BAGGRUNDSBILLEDE -->
+        <section class="img-body">
+            <!-- INTRO -->
+            <div class="intro-tekst">
+                <p>Dette portfolio samler mine projekter, processer og refleksioner gennem min uddannelse som
+                    multimediedesigner.</p>
+                <p>Jeg tror på, at godt design handler om mere end æstetik og funktionalitet. Det handler om at skabe
+                    forbindelser, vække følelser og gøre komplekse budskaber nærværende og forståelige.</p>
+            </div>
+
+            <!-- PROJEKTER -->
+            <section class="projekter">
+
+                <article class="projekt05">
+                    <div class="projektbillede">
+                        <video class="forside-video" autoplay muted loop playsinline>
+                            <source src="video/video-projekt05.mp4" type="video/mp4">
+                        </video>
+
+                    </div>
+                    <div class="projekttekst">
+                        <h3>Project</h3>
+                        <h2 class="projekt-nummer">05</h2>
+                        <a href="work.html">Læs mere →</a>
+                    </div>
+                </article>
+
+                <article class="projekt02">
+                    <div class="projekttekst">
+                        <h3>Project</h3>
+                        <h2 class="projekt-nummer">02</h2>
+                        <a href="work.html">Læs mere →</a>
+                    </div>
+                    <div class="projektbillede">
+                        <img src="img/projekt-02-desktop.webp" alt="Projekt 02">
+                    </div>
+                </article>
+
+                <article class="projekt06">
+                    <div class="projektbillede">
+                        <video class="forside-video" autoplay muted loop playsinline>
+                            <source src="video/video-projekt06.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="projekttekst">
+                        <h3>Project</h3>
+                        <h2 class="projekt-nummer">06</h2>
+                        <a href="work.html">Læs mere →</a>
+                    </div>
+                </article>
+
+                <article class="projekt04">
+                    <div class="projekttekst">
+                        <h3>Project</h3>
+                        <h2 class="projekt-nummer">04</h2>
+                        <a href="work.html">Læs mere →</a>
+                    </div>
+                    <div class="projektbillede">
+                        <img src="img/projekt-04-desktop.webp" alt="Projekt 04">
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- SE ALLE PROJEKTER -->
+            <div class="semineprojekter-link">
+                <a href="work.html">Se alle mine projekter →</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIL TIL TOPPEN -->
+    <a href="#" class="top-pil" aria-label="Scroll til toppen">↑</a>
+
+    <script src="javascript.js"></script>
+</body>
+
+</html>

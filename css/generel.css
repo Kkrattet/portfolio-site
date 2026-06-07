@@ -1,0 +1,292 @@
+/* ================================================
+   KAMILLA KRATTET — generel.css
+   ------------------------------------------------
+   Indhold:
+   1. Variabler & reset
+   2. Typografi
+   3. Header
+   4. Burger menu
+   5. Menu
+   6. Top pil
+   7. Responsivt
+   ================================================ */
+
+/* ------------------------------------------------
+   1. VARIABLER & RESET
+   ------------------------------------------------ */
+
+:root {
+  --blue: #2721db;
+  --red: #fe1010;
+  --darkgrey: #262626;
+  --lightgrey: #fbfbfb;
+  --white: #ffffff;
+
+  --overskrift: "Inter", sans-serif;
+  --underskrift: "Barlow Condensed", sans-serif;
+  --haandskrift: "Caveat", cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--overskrift);
+  background-color: var(--lightgrey);
+  color: var(--darkgrey);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  font-family: var(--haandskrift);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ------------------------------------------------
+   2. TYPOGRAFI
+   ------------------------------------------------ */
+
+h1 {
+  font-family: var(--overskrift);
+  font-weight: 700;
+  font-size: clamp(3.5rem, 14vw, 10rem);
+  color: var(--blue);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(5rem, 6vw, 10rem);
+  color: var(--blue);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(1.2rem, 2vw, 1.2rem);
+  color: var(--blue);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+p {
+  font-family: var(--overskrift);
+  font-size: clamp(0.8rem, 2vw, 3rem);
+  line-height: 1.6;
+  color: var(--blue);
+}
+
+.haandskrift {
+  font-family: var(--haandskrift);
+  font-size: clamp(2.5rem, 5vw, 3rem);
+  font-weight: 400;
+  color: var(--blue);
+  display: inline-block;
+  transform: rotate(-3deg);
+}
+/* ------------------------------------------------
+   3. HEADER
+   ------------------------------------------------ */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.8rem 1.5rem;
+  background-color: transparent;
+  transition: transform 0.35s ease;
+}
+
+.header.skjult {
+  transform: translateY(-100%);
+}
+
+.navn-knap {
+  font-family: var(--overskrift);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+  transition: opacity 0.2s;
+}
+
+.navn-knap:hover {
+  opacity: 0.6;
+}
+
+/* ------------------------------------------------
+   4. BURGER MENU
+   ------------------------------------------------ */
+
+.burger-knap {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 200;
+}
+
+.burger-knap-streg {
+  display: block;
+  width: 28px;
+  height: 2.5px;
+  background-color: var(--blue);
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.burger-knap.aktiv .burger-knap-streg:nth-child(1) {
+  transform: translateY(7.5px) rotate(45deg);
+}
+
+.burger-knap.aktiv .burger-knap-streg:nth-child(2) {
+  transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* ------------------------------------------------
+   5. MENU
+   ------------------------------------------------ */
+
+.menu {
+  position: fixed;
+  inset: 0;
+  background-color: var(--blue);
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  padding: 1.8rem 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0);
+  transform-origin: center center;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.menu.aktiv {
+  opacity: 1;
+  pointer-events: all;
+  transform: scale(1);
+}
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navn-menu {
+  font-family: var(--overskrift);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+.kryds-knap {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  font-size: 1.8rem;
+  line-height: 1;
+  padding: 0.3rem;
+}
+
+.links-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  flex: 1;
+}
+
+.link-menu {
+  font-family: var(--overskrift);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 10vw, 3rem);
+  text-transform: uppercase;
+  color: var(--white);
+  letter-spacing: -0.02em;
+  transition: color 0.2s;
+}
+
+.link-menu:hover {
+  color: var(--red);
+}
+
+/* ------------------------------------------------
+   6. TOP PIL
+   ------------------------------------------------ */
+
+.top-pil {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 2rem;
+  z-index: 9999;
+  font-size: 3rem;
+  color: var(--blue);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  line-height: 1;
+}
+
+.top-pil.synlig {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.top-pil:hover {
+  color: var(--red);
+}
+
+/* ------------------------------------------------
+   7. RESPONSIVT
+   ------------------------------------------------ */
+
+@media (min-width: 900px) {
+  .header {
+    padding: 1.5rem 4rem;
+  }
+
+  .navn-knap {
+    font-size: 0.9rem;
+  }
+
+  .menu {
+    padding: 1.5rem 4rem;
+  }
+}

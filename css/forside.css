@@ -1,0 +1,157 @@
+/* ================================================
+   KAMILLA KRATTET — forside.css
+   ================================================ */
+
+/* ── HERO ── */
+
+.img-header {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+}
+
+.img-header img {
+  width: 100%;
+  height: 60vw;
+  max-height: 90vh;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.img-header h1 {
+  position: absolute;
+  bottom: 30%;
+  left: 5%;
+  line-height: 0.9;
+}
+
+/* ── BODY BAGGRUND ── */
+
+.img-body {
+  background-image: url("../img/baggrundforside.webp");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+/* ── INTRO TEKST ── */
+
+.intro-tekst {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 3rem 8rem 4rem 2.2rem;
+  font-weight: 500;
+}
+
+/* ── PROJEKTER ── */
+
+.projekter {
+  max-width: 1200px;
+  margin: 0 2rem 5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+.projekt02,
+.projekt04,
+.projekt05,
+.projekt06 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 1rem;
+}
+
+.projektbillede {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projektbillede img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.projekttekst {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.projekttekst a {
+  font-family: var(--haandskrift);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-top: 0.5rem;
+  display: inline-block;
+}
+
+.projekttekst a:hover {
+  color: var(--red);
+}
+
+.forside-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+/* ── SE ALLE PROJEKTER ── */
+
+.semineprojekter-link {
+  margin: 1rem 1rem 0rem 1rem;
+  padding: 2rem 1.5rem 10rem 2rem;
+}
+
+.semineprojekter-link a {
+  font-family: var(--haandskrift);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.semineprojekter-link a:hover {
+  color: var(--red);
+}
+
+/* ── DESKTOP ── */
+
+@media (min-width: 900px) {
+  .intro-tekst {
+    flex-direction: row;
+    padding: 4rem;
+    gap: 3rem;
+  }
+
+  .intro-tekst p {
+    flex: 1;
+  }
+
+  .projekter {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 4rem 5rem;
+    gap: 7rem;
+  }
+
+  .semineprojekter-link {
+    padding: 1rem 4rem 6rem;
+  }
+}
