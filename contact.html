@@ -8,6 +8,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
     <link rel="manifest" href="favicon/site.webmanifest">
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src https://www.youtube.com; connect-src 'self';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kamilla Krattet — Contact</title>
     <link rel="stylesheet" href="css/generel.css">
@@ -31,7 +33,7 @@
     </header>
 
     <!-- MENU -->
-    <nav class="menu" id="menu" aria-label="Primær navigation" aria-hidden="true">
+    <nav class="menu" id="menu" aria-label="Primær navigation">
         <div class="menu-header">
             <span class="navn-menu">Kamilla Krattet</span>
             <button class="kryds-knap" aria-label="Luk menu">✕</button>
@@ -56,7 +58,7 @@
 
             <!-- Intro -->
             <div class="intro-tekst">
-                <h3>Kan du se et samarbejde?</h3>
+                <h2 class="intro-overskrift">Kan du se et samarbejde?</h2>
                 <p>Har du en idé, et projekt eller en mulighed for samarbejde?
                     Jeg er altid nysgerrig på nye udfordringer, kreative projekter og spændende samarbejder inden for
                     design,

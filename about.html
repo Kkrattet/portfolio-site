@@ -8,6 +8,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
     <link rel="manifest" href="favicon/site.webmanifest">
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src https://www.youtube.com; connect-src 'self';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kamilla Krattet — About</title>
     <link rel="stylesheet" href="css/generel.css">
@@ -31,7 +33,7 @@
     </header>
 
     <!-- MENU -->
-    <nav class="menu" id="menu" aria-label="Primær navigation" aria-hidden="true">
+    <nav class="menu" id="menu" aria-label="Primær navigation">
         <div class="menu-header">
             <span class="navn-menu">Kamilla Krattet</span>
             <button class="kryds-knap" aria-label="Luk menu">✕</button>
@@ -55,7 +57,7 @@
 
             <!-- Intro tekst -->
             <div class="intro-tekst">
-                <h3>Mit navn er Kamilla</h3>
+                <h2 class="intro-overskrift">Mit navn er Kamilla</h2>
                 <p>Jeg tror på, at design kan mere end at informere. Det kan inspirere, skabe forbindelse og bidrage til
                     positiv
                     forandring. Jeg drives af at skabe digitale oplevelser, der kan mærkes og giver mening for

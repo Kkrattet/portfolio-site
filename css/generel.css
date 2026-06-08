@@ -248,6 +248,7 @@ p {
   color: var(--white);
   transition: color 0.2s;
   letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 .link-menu:hover {
@@ -314,4 +315,17 @@ p {
     width: 40px;
     height: 5px;
   }
+}
+
+/* ------------------------------------------------
+   8. INTRO OVERSKRIFT (semantisk h2, visuelt h3-stil)
+   ------------------------------------------------ */
+h2.intro-overskrift {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  color: var(--blue);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: normal;
 }

@@ -8,6 +8,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
     <link rel="manifest" href="favicon/site.webmanifest">
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src https://www.youtube.com; connect-src 'self';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kamilla Krattet — Work</title>
     <link rel="stylesheet" href="css/generel.css">
@@ -31,7 +33,7 @@
     </header>
 
     <!-- MENU -->
-    <nav class="menu" id="menu" aria-label="Primær navigation" aria-hidden="true">
+    <nav class="menu" id="menu" aria-label="Primær navigation">
         <div class="menu-header">
             <span class="navn-menu">Kamilla Krattet</span>
             <button class="kryds-knap" aria-label="Luk menu">✕</button>
@@ -54,7 +56,7 @@
         <!-- BODY MED BAGGRUNDSBILLEDE -->
         <section class="img-body">
             <div class="intro-tekst">
-                <h3>Mine projekter</h3>
+                <h2 class="intro-overskrift">Mine projekter</h2>
                 <p>Hvert projekt fortæller en historie. Her kan du udforske et udvalg af mit arbejde, hvor design,
                     identitet og digitale løsninger er udviklet med fokus på at skabe værdi.</p>
                 <p>Jeg arbejder med digitale oplevelser, der vækker følelser og styrker forbindelsen mellem mennesker og
@@ -190,7 +192,7 @@
                         </div>
                         <h3 class="projekt-kategori">Video produktion</h3>
                     </div>
-                    <iframe class="projekt-video"
+                    <iframe class="projekt-video" title="Projekt05-Video"
                         src="https://www.youtube.com/embed/cjZzuPE70-M?autoplay=0&mute=0&controls=1" frameborder="0"
                         allow="autoplay; fullscreen" allowfullscreen>
                     </iframe>
@@ -220,7 +222,7 @@
                             <h2 class="projekt-nummer">06</h2>
                         </div>
                     </div>
-                    <iframe class="projekt-video"
+                    <iframe class="projekt-video" title="Projekt06-Video"
                         src="https://www.youtube.com/embed/80szAW3kOTc?autoplay=0&mute=0&controls=1" frameborder="0"
                         allow="autoplay; fullscreen" allowfullscreen>
                     </iframe>

@@ -8,6 +8,9 @@ const burgerKnap = document.querySelector(".burger-knap");
 const menu = document.querySelector(".menu");
 const krydsKnap = document.querySelector(".kryds-knap");
 
+// Sæt initial aria-hidden state via JS (ikke i HTML, for at undgå accessibility fejl)
+menu.setAttribute("aria-hidden", "true");
+
 function aabneMenu() {
   burgerKnap.classList.add("aktiv");
   menu.classList.add("aktiv");
