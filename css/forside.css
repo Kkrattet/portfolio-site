@@ -105,10 +105,9 @@
 
 .forside-video {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 5.34 / 3;
   display: block;
-  object-fit: cover;
-  cursor: pointer;
+  border: none;
 }
 
 /* ── SE ALLE PROJEKTER ── */
