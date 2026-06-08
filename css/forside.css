@@ -132,33 +132,23 @@
 
 /* ── DESKTOP ── */
 @media (min-width: 900px) {
+  .img-header h1 {
+    bottom: 15%;
+  }
+
   .intro-tekst {
-    flex-direction: row;
     max-width: 1200px;
-    padding: 6rem 15rem 6rem 13rem;
-    gap: 2rem;
-    font-size: 0.9rem;
-    font-weight: 500;
+    margin: 0 auto;
+    padding: 6rem 4rem;
   }
-
-  .intro-tekst p {
-    flex: 1;
-  }
-
   .projekter {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem 4rem 5rem;
-    gap: 7rem;
   }
-
   .semineprojekter-link {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 15rem 4rem 10rem 10rem;
-  }
-
-  .semineprojekter-link a {
-    font-size: 1.4rem;
+    padding: 8rem 4rem 10rem;
   }
 }

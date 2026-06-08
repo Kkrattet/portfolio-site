@@ -68,9 +68,9 @@
 /* ── SIGNATUR ── */
 
 .signatur {
-  padding: 2rem 5rem 0.5rem;
   align-items: center;
-  text-align: right;
+  text-align: left;
+  padding: 2rem 2rem 0.5rem;
 }
 
 /* ── KONTAKTOPLYSNINGER ── */
@@ -78,11 +78,11 @@
 .kontaktoplysninger {
   display: flex;
   flex-direction: column;
-  text-align: right;
+  text-align: left;
   gap: 0.25rem;
-  padding: 0.5rem 5rem 6rem;
   font-size: 1rem;
   font-weight: 500;
+  padding: 0.5rem 2rem 4rem;
 }
 
 .kontaktoplysninger p {
@@ -106,8 +106,8 @@
 /* Links videre  */
 .semineprojekter-link {
   margin: 0rem 1rem 0rem 1rem;
-  padding: 0rem 1.5rem 10rem 8rem;
-  text-align: left;
+  padding: 0rem 4rem 10rem 0rem;
+  text-align: right;
 }
 
 .semineprojekter-link a {
@@ -129,10 +129,14 @@
 /* ── DESKTOP ── */
 
 @media (min-width: 900px) {
+  .img-header h1 {
+    bottom: 15%;
+  }
+
   .intro-tekst {
     max-width: 1200px;
-    padding: 8rem 35rem 6rem 13rem;
-    gap: 2rem;
+    margin: 0 auto;
+    padding: 8rem 4rem 6rem;
     font-size: 0.9rem;
     font-weight: 500;
   }
@@ -143,39 +147,45 @@
     align-items: center;
     max-width: 1200px;
     margin: 0 auto;
-    padding-left: 4rem;
+    padding: 0 4rem;
   }
+
   .whats-next h2 {
     font-size: 10rem;
   }
+
   .tekst2 {
-    font-size: 2rem;
+    font-size: 1.5rem;
     font-weight: 400;
+    padding-right: 4rem;
   }
 
   .signatur {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 12rem 4rem 0.5rem 3rem;
+    padding: 10rem 4rem 1rem;
     text-align: left;
   }
+
   .haandskrift {
     font-size: 4rem;
   }
+
   .kontaktoplysninger {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0.5rem 4rem 8rem 4rem;
+    padding: 0 4rem 8rem 5rem;
     text-align: left;
   }
+
   .semineprojekter-link {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 2rem 4rem 15rem 5rem;
+    padding: 2rem 4rem 10rem;
     text-align: right;
   }
 
   .semineprojekter-link a {
-    font-size: 1.4rem;
+    font-size: 1rem;
   }
 }
