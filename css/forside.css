@@ -31,7 +31,7 @@
 .img-body {
   background-image: url("../img/baggrundforside.webp");
   background-size: cover;
-  background-position: center top;
+  background-position: center 30%;
   background-repeat: no-repeat;
 }
 
