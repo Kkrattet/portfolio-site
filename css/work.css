@@ -199,6 +199,18 @@
 /* ── DESKTOP ── */
 
 @media (min-width: 900px) {
+  .intro-tekst {
+    flex-direction: row;
+    max-width: 1200px;
+    padding: 6rem 1rem 6rem 14rem;
+    gap: 1.5rem;
+    font-size: 0.5rem;
+    font-weight: 500;
+  }
+
+  .intro-tekst p {
+    flex: 1;
+  }
   .img-body-tekst {
     padding: 7rem 4rem 3rem;
     max-width: 45%;
@@ -225,7 +237,7 @@
   }
 
   .projekt-tekst {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 2rem;
     align-items: stretch;
   }
@@ -234,5 +246,18 @@
     width: 130px;
     height: 130px;
     font-size: 0.85rem;
+  }
+  .projekt-kategori {
+    font-size: 2rem;
+    padding: 0;
+  }
+  .semineprojekter-link {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8rem 4rem 15rem 5rem;
+  }
+
+  .semineprojekter-link a {
+    font-size: 1.4rem;
   }
 }

@@ -64,7 +64,7 @@ img {
 h1 {
   font-family: var(--overskrift);
   font-weight: 700;
-  font-size: clamp(3.5rem, 14vw, 10rem);
+  font-size: clamp(3.5rem, 14vw, 12rem);
   color: var(--blue);
   line-height: 0.9;
   letter-spacing: -0.02em;
@@ -73,7 +73,7 @@ h1 {
 h2 {
   font-family: var(--underskrift);
   font-weight: 700;
-  font-size: clamp(5rem, 6vw, 10rem);
+  font-size: clamp(5rem, 6vw, 55rem);
   color: var(--blue);
   line-height: 1;
   text-transform: uppercase;
@@ -82,7 +82,7 @@ h2 {
 h3 {
   font-family: var(--underskrift);
   font-weight: 700;
-  font-size: clamp(1.2rem, 2vw, 1.2rem);
+  font-size: clamp(1.2rem, 2vw, 2rem);
   color: var(--blue);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -90,14 +90,14 @@ h3 {
 
 p {
   font-family: var(--overskrift);
-  font-size: clamp(0.8rem, 2vw, 3rem);
+  font-size: clamp(0.8rem, 2vw, 1.5rem);
   line-height: 1.6;
   color: var(--blue);
 }
 
 .haandskrift {
   font-family: var(--haandskrift);
-  font-size: clamp(2.5rem, 5vw, 3rem);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
   font-weight: 400;
   color: var(--blue);
   display: inline-block;
@@ -156,20 +156,19 @@ p {
 
 .burger-knap-streg {
   display: block;
-  width: 28px;
-  height: 2.5px;
+  width: 25px;
+  height: 3px;
   background-color: var(--blue);
   transition:
     transform 0.3s ease,
     opacity 0.3s ease;
 }
-
 .burger-knap.aktiv .burger-knap-streg:nth-child(1) {
-  transform: translateY(7.5px) rotate(45deg);
+  transform: translateY(7px) rotate(45deg);
 }
 
 .burger-knap.aktiv .burger-knap-streg:nth-child(2) {
-  transform: translateY(-7.5px) rotate(-45deg);
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 /* ------------------------------------------------
@@ -235,12 +234,11 @@ p {
 
 .link-menu {
   font-family: var(--overskrift);
-  font-weight: 600;
-  font-size: clamp(2.5rem, 10vw, 3rem);
-  text-transform: uppercase;
+  font-weight: 550;
+  font-size: clamp(2.5rem, 10vw, 5rem);
   color: var(--white);
-  letter-spacing: -0.02em;
   transition: color 0.2s;
+  letter-spacing: 0.02em;
 }
 
 .link-menu:hover {
@@ -288,5 +286,23 @@ p {
 
   .menu {
     padding: 1.5rem 4rem;
+  }
+
+  p {
+    font-weight: 400;
+  }
+
+  .navn-knap {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+  }
+  .navn-menu {
+    font-size: 1.2rem;
+    margin-top: 2rem;
+  }
+
+  .burger-knap-streg {
+    width: 40px;
+    height: 5px;
   }
 }

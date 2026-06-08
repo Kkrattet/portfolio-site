@@ -132,12 +132,14 @@
 }
 
 /* ── DESKTOP ── */
-
 @media (min-width: 900px) {
   .intro-tekst {
     flex-direction: row;
-    padding: 4rem;
-    gap: 3rem;
+    max-width: 1200px;
+    padding: 6rem 15rem 6rem 13rem;
+    gap: 2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
   }
 
   .intro-tekst p {
@@ -152,6 +154,12 @@
   }
 
   .semineprojekter-link {
-    padding: 1rem 4rem 6rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15rem 4rem 10rem 10rem;
+  }
+
+  .semineprojekter-link a {
+    font-size: 1.4rem;
   }
 }

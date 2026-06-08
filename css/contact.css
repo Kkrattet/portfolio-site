@@ -46,7 +46,7 @@
   font-weight: 500;
 }
 
-/* ── WHATS NEXT: mobil = én kolonne ── */
+/* ── WHATS NEXT── */
 
 .whats-next {
   display: flex;
@@ -103,32 +103,79 @@
 .kontaktoplysninger a:hover {
   color: var(--red);
 }
+/* Links videre  */
+.semineprojekter-link {
+  margin: 0rem 1rem 0rem 1rem;
+  padding: 0rem 1.5rem 10rem 8rem;
+  text-align: left;
+}
+
+.semineprojekter-link a {
+  font-family: var(--haandskrift);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.semineprojekter-link a:hover {
+  color: var(--red);
+}
+.semineprojekter-link a:hover {
+  color: var(--red);
+}
 
 /* ── DESKTOP ── */
 
 @media (min-width: 900px) {
   .intro-tekst {
-    padding: 4rem 10% 2rem;
-    max-width: 500px;
+    max-width: 1200px;
+    padding: 8rem 35rem 6rem 13rem;
+    gap: 2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
   }
 
   .whats-next {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 3rem;
-    padding: 2rem 10% 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 4rem;
   }
-
+  .whats-next h2 {
+    font-size: 10rem;
+  }
   .tekst2 {
-    font-size: 0.9rem;
+    font-size: 2rem;
+    font-weight: 400;
   }
 
   .signatur {
-    padding: 4rem 30% 0.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12rem 4rem 0.5rem 3rem;
+    text-align: left;
+  }
+  .haandskrift {
+    font-size: 4rem;
+  }
+  .kontaktoplysninger {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5rem 4rem 8rem 4rem;
+    text-align: left;
+  }
+  .semineprojekter-link {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 4rem 15rem 5rem;
+    text-align: right;
   }
 
-  .kontaktoplysninger {
-    padding: 0.5rem 10% 8rem;
+  .semineprojekter-link a {
+    font-size: 1.4rem;
   }
 }

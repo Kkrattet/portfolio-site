@@ -81,45 +81,6 @@
   padding: 0rem 2rem 5rem;
 }
 
-/* ── DESKTOP ── */
-
-@media (min-width: 900px) {
-  .intro-tekst {
-    padding: 4rem 10% 3rem;
-    max-width: 500px;
-  }
-
-  .om-sektion-1 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: stretch;
-    gap: 3rem;
-    padding: 2rem 10% 4rem;
-  }
-
-  .om-sektion-2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: stretch;
-    gap: 3rem;
-    padding: 2rem 10% 4rem;
-  }
-
-  .om-billede img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .om-tekst p {
-    font-size: 0.9rem;
-  }
-
-  .signatur {
-    padding: 1rem 10% 6rem;
-  }
-}
-
 /* ── MIN REJSE ── */
 
 .min-rejse {
@@ -204,12 +165,6 @@
   }
 }
 
-@media (min-width: 900px) {
-  .min-rejse {
-    padding: 6rem 10%;
-  }
-}
-
 /* ── KONTAKT LINK ── */
 
 .kontakt-link {
@@ -228,4 +183,70 @@
 
 .kontakt-link a:hover {
   color: var(--red);
+}
+
+/* ── DESKTOP ── */
+
+@media (min-width: 900px) {
+  .intro-tekst {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    display: flex;
+    max-width: 1200px;
+    padding: 6rem 36rem 6rem 0rem;
+    gap: 1.5rem;
+    margin: 0 auto;
+    font-size: 1rem;
+  }
+
+  .om-sektion-1,
+  .om-sektion-2 {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 0rem 0rem 0rem;
+  }
+
+  /* Sektion 2:  */
+  .om-sektion-2 .om-billede {
+    order: 2;
+  }
+
+  .om-sektion-2 .om-tekst {
+    order: 1;
+  }
+
+  .om-billede img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .om-tekst p {
+    font-size: 1.2rem;
+  }
+
+  .signatur {
+    padding: 0rem 4rem 10rem 0rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .min-rejse {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6rem 0rem 5rem 0rem;
+  }
+
+  .kontakt-link {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 4rem 6rem 0rem;
+  }
+
+  .kontakt-link a {
+    font-size: 1.4rem;
+  }
 }
