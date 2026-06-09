@@ -1,14 +1,9 @@
-/* ================================================
-   KAMILLA KRATTET — javascript.js
-   ================================================ */
-
 /* ── MENU ── */
 
 const burgerKnap = document.querySelector(".burger-knap");
 const menu = document.querySelector(".menu");
 const krydsKnap = document.querySelector(".kryds-knap");
 
-// Sæt initial aria-hidden state via JS (ikke i HTML, for at undgå accessibility fejl)
 menu.setAttribute("aria-hidden", "true");
 
 function aabneMenu() {
@@ -92,7 +87,6 @@ const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        // Lille forsinkelse på billedet så tekst og billede ikke rammer samtidig
         const forsinkelse = entry.target.classList.contains("projektbillede") ? 150 : 0;
         setTimeout(() => {
           entry.target.classList.add("synlig");
@@ -125,7 +119,7 @@ popupAabenKnapper.forEach((knap) => {
   });
 });
 
-// Luk popup via ✕ knap
+// Luk popup
 popupLukKnapper.forEach((knap) => {
   knap.addEventListener("click", () => {
     const popup = knap.closest(".popup-overlay");
@@ -136,8 +130,7 @@ popupLukKnapper.forEach((knap) => {
     }
   });
 });
-
-// Luk popup med Escape-tasten
+// Luk popup
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     allePopups.forEach((popup) => {

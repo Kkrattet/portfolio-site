@@ -1,7 +1,3 @@
-/* ================================================
-   KAMILLA KRATTET — contact.css
-   ================================================ */
-
 /* ── HERO ── */
 
 .img-header {
@@ -80,7 +76,7 @@
   flex-direction: column;
   text-align: left;
   gap: 0.25rem;
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: 500;
   padding: 0.5rem 2rem 4rem;
 }
@@ -92,7 +88,7 @@
 .kontaktoplysninger a {
   font-family: var(--haandskrift);
   font-weight: 700;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--blue);
@@ -113,7 +109,7 @@
 .semineprojekter-link a {
   font-family: var(--haandskrift);
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 1rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--blue);
@@ -168,12 +164,13 @@
   }
 
   .haandskrift {
-    font-size: 4rem;
+    font-size: 4.2rem;
   }
 
   .kontaktoplysninger {
     max-width: 1200px;
     margin: 0 auto;
+    font-size: 1.5rem;
     padding: 0 4rem 8rem 5rem;
     text-align: left;
   }
@@ -186,6 +183,6 @@
   }
 
   .semineprojekter-link a {
-    font-size: 1rem;
+    font-size: 1.5rem;
   }
 }
