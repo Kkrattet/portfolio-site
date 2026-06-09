@@ -195,19 +195,202 @@
   color: var(--red);
 }
 
-/* ── DESKTOP ── */
+/* ── POPUP OVERLAY ── */
 
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: var(--blue);
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.97);
+  transform-origin: center center;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+  overflow-y: auto;
+}
+
+.popup-overlay.aktiv {
+  opacity: 1;
+  pointer-events: all;
+  transform: scale(1);
+}
+
+.popup-luk {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  font-size: 1.8rem;
+  line-height: 1;
+  padding: 0.3rem;
+  align-self: flex-end;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  transition: color 0.2s;
+}
+
+.popup-luk:hover {
+  color: var(--red);
+}
+
+.popup-indhold {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 0 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+}
+
+.popup-nummer {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(8rem, 30vw, 20rem);
+  color: var(--white);
+  opacity: 0.08;
+  line-height: 1;
+  position: absolute;
+  top: 0;
+  right: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.popup-tekst {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.popup-kategori {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(2rem, 6vw, 5rem);
+  color: var(--white);
+  text-transform: uppercase;
+  line-height: 1;
+  margin: 0;
+}
+
+.popup-undertitel {
+  font-family: var(--haandskrift);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--white);
+  opacity: 0.8;
+  margin: -1rem 0 0;
+  transform: rotate(-1deg);
+}
+
+.popup-sektion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.popup-sektion h4 {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--white);
+  opacity: 0.5;
+}
+
+.popup-sektion p {
+  font-family: var(--overskrift);
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  line-height: 1.7;
+  color: var(--white);
+  font-weight: 400;
+}
+
+.popup-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  border: 2px solid var(--white);
+  color: var(--white);
+  font-family: var(--overskrift);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  align-self: flex-start;
+  margin-top: 1rem;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+  text-decoration: none;
+}
+
+.popup-link:hover {
+  background-color: var(--white);
+  color: var(--blue);
+}
+
+button.projekt-link {
+  cursor: pointer;
+  border: none;
+  font-family: var(--haandskrift);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* ── DESKTOP ── */
 @media (min-width: 900px) {
+  .popup-overlay {
+    padding: 2rem 4rem;
+  }
+
+  .popup-indhold {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+    padding: 3rem 0 6rem;
+  }
+
+  .popup-nummer {
+    position: relative;
+    font-size: clamp(10rem, 15vw, 18rem);
+    opacity: 0.08;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    align-self: flex-start;
+    flex-shrink: 0;
+  }
+
+  .popup-tekst {
+    flex: 1;
+    padding-top: 1rem;
+  }
+
   .intro-tekst {
     max-width: 1200px;
     margin: 0 auto;
     padding: 6rem 4rem;
   }
+
   .projekter {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem 4rem 7rem;
   }
+
   .semineprojekter-link {
     max-width: 1200px;
     margin: 0 auto;

@@ -41,7 +41,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 1rem;
-  padding: 3rem 8rem 4rem 2.2rem;
+  padding: 3rem 2rem 4rem;
   font-weight: 500;
 }
 
@@ -49,16 +49,27 @@
 
 .projekter {
   max-width: 1200px;
-  margin: 0 2rem 5rem 3rem;
+  margin: 0 auto;
+  padding: 0 2rem 5rem;
   display: flex;
   flex-direction: column;
   gap: 8rem;
 }
 
+.projekter-overskrift {
+  padding: 0 0 1rem 0;
+  margin-bottom: -4rem;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
 .projekt02,
-.projekt04,
-.projekt05,
-.projekt06 {
+.projekt03,
+.projekt06,
+.projekt07 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -113,8 +124,9 @@
 /* ── SE ALLE PROJEKTER ── */
 
 .semineprojekter-link {
-  margin: 1rem 1rem 0rem 1rem;
-  padding: 2rem 1.5rem 10rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 2rem 10rem;
 }
 
 .semineprojekter-link a {
@@ -130,12 +142,53 @@
   color: var(--red);
 }
 
+/* ── SCROLL ANIMATIONER ── */
+
+.projekt06 .projekttekst,
+.projekt07 .projekttekst,
+.projekt02 .projekttekst,
+.projekt03 .projekttekst {
+  opacity: 0;
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.projekt06 .projekttekst,
+.projekt07 .projekttekst {
+  transform: translateX(-60px);
+}
+.projekt02 .projekttekst,
+.projekt03 .projekttekst {
+  transform: translateX(60px);
+}
+.projekt06 .projektbillede,
+.projekt07 .projektbillede {
+  opacity: 0;
+  transform: translateX(60px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+.projekt02 .projektbillede,
+.projekt03 .projektbillede {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s ease;
+}
+
+.synlig {
+  opacity: 1 !important;
+  transform: translate(0) !important;
+}
+
 /* ── DESKTOP ── */
 @media (min-width: 900px) {
   .img-header h1 {
     bottom: 15%;
   }
-
   .intro-tekst {
     max-width: 1200px;
     margin: 0 auto;

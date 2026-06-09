@@ -84,3 +84,65 @@ window.addEventListener("scroll", () => {
 
   sidsteScroll = nuvaerendeScroll;
 });
+
+// ── SCROLL ANIMATIONER MED PROJEKTERNE ──
+const animerElementer = document.querySelectorAll(".projekter-overskrift, .projektbillede, .projekttekst");
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        // Lille forsinkelse på billedet så tekst og billede ikke rammer samtidig
+        const forsinkelse = entry.target.classList.contains("projektbillede") ? 150 : 0;
+        setTimeout(() => {
+          entry.target.classList.add("synlig");
+        }, forsinkelse);
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.2 },
+);
+
+animerElementer.forEach((el) => observer.observe(el));
+
+// ── POPUP OVERLAY ──
+
+const popupAabenKnapper = document.querySelectorAll(".popup-aaben");
+const popupLukKnapper = document.querySelectorAll(".popup-luk");
+const allePopups = document.querySelectorAll(".popup-overlay");
+
+// Åbn popup
+popupAabenKnapper.forEach((knap) => {
+  knap.addEventListener("click", () => {
+    const popupId = knap.dataset.popup;
+    const popup = document.getElementById(popupId);
+    if (popup) {
+      popup.classList.add("aktiv");
+      popup.removeAttribute("inert");
+      document.body.style.overflow = "hidden";
+    }
+  });
+});
+
+// Luk popup via ✕ knap
+popupLukKnapper.forEach((knap) => {
+  knap.addEventListener("click", () => {
+    const popup = knap.closest(".popup-overlay");
+    if (popup) {
+      popup.classList.remove("aktiv");
+      popup.setAttribute("inert", "");
+      document.body.style.overflow = "";
+    }
+  });
+});
+
+// Luk popup med Escape-tasten
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    allePopups.forEach((popup) => {
+      popup.classList.remove("aktiv");
+    });
+    document.body.style.overflow = "";
+  }
+});

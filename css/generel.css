@@ -318,7 +318,7 @@ p {
 }
 
 /* ------------------------------------------------
-   8. INTRO OVERSKRIFT (semantisk h2, visuelt h3-stil)
+   8. INTRO OVERSKRIFT 
    ------------------------------------------------ */
 h2.intro-overskrift {
   font-family: var(--underskrift);
@@ -326,6 +326,15 @@ h2.intro-overskrift {
   font-size: clamp(1.2rem, 2vw, 2rem);
   color: var(--blue);
   letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: normal;
+}
+h2.projekter-overskrift {
+  font-family: var(--underskrift);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2vw, 3.5rem);
+  color: var(--blue);
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: normal;
 }
